@@ -7,9 +7,12 @@
   "type": "module",
   "scripts": {
     "ready": "vp check && vp run -r test && vp run -r build",
-    "prepare": "vp config"
+    "agent": "stem dsh web",
+    "dev": "vp run -r --parallel dev",
+    "prepare": "vp run ready && vp config && stem config"
   },
   "devDependencies": {
+    "@agent-stem/core": "workspace:*",
     "@cloudflare/oxlint-config": "^0.2.0",
     "vite-plus": "catalog:"
   },

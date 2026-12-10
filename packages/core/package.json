@@ -1,0 +1,40 @@
+{
+  "name": "@agent-stem/core",
+  "version": "0.0.0",
+  "description": "The undifferentiated core of Agent Stem.",
+  "license": "MIT",
+  "bin": {
+    "stem": "./dist/bin.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "vp pack",
+    "dev": "vp pack --watch",
+    "test": "vp test",
+    "check": "vp check",
+    "prepublishOnly": "vp run build"
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh": "0.2.2-rc.5",
+    "commander": "catalog:"
+  },
+  "devDependencies": {
+    "@commander-js/extra-typings": "catalog:",
+    "@types/node": "catalog:",
+    "typescript": "catalog:",
+    "vite-plus": "catalog:"
+  },
+  "engines": {
+    "dsh": "0.2.2-rc.5"
+  }
+}
